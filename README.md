@@ -6,11 +6,14 @@
 
 **Twin Ledger: 10 scenes, 95 differences, 6 mutation types, combo scoring, full hunt ledger.**
 
-A spot-the-difference hunt across ten procedural places — harbour, market,
-orchard, night station, lighthouse, festival, farmyard, observatory, bakery
-street and winter pier. Both panels are drawn from one shared object list;
-only the registered mutations differ: colour swap, vanished, shifted,
-resized, tilted, and number changed.
+A spot-the-difference hunt across ten distinct places — harbour dawn, night
+market, kite festival, orchard rows, night station, lighthouse point,
+farmyard noon, observatory hill, bakery street and winter pier. Each place
+has its own backdrop, landmarks and signature props (stalls and string
+lights, kites and bunting, a dome and telescope, snowmen and ice floes).
+Both panels are drawn from one shared object list; only the registered
+mutations differ, and they are bold enough to read in a thumbnail: opposite
+colour swap, vanished, long shift, resized, hard tilt, and number changed.
 
 - 10 scenes, 5–14 differences each (95 total), rising difficulty
 - Combo scoring up to x5; wrong clicks cost 25 pts, 3 seconds and the combo
